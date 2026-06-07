@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">Desconecta</string>
+    <string name="accessibility_label">Desconecta — bloqueo de apps al superar el límite</string>
+    <string name="accessibility_description">Detecta la app en primer plano para mostrar la pantalla de bloqueo cuando superas tu límite diario configurado. No recoge contenido ni datos personales.</string>
+</resources>
